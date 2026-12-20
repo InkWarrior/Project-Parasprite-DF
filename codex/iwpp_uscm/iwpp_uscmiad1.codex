@@ -1,0 +1,21 @@
+{
+  "id" : "iwpp_uscmiad1",
+  "title" : "Subject 0 - Observations",
+  "description" : "A confiscated journal, seems like a draft for an unreleased report.",
+  "icon" : "placeholder.png",
+  "contentPages" : [ 
+  
+  "Each time an experimental subject gets to consume a test subject, it does not seem to be able to fully digest it, so, after a couple hours, the subject will discard a lump of biowaste. Officially, this lump is labeled as Subject 0 among our peers; other, far more informal names, have arise too: waste, canker, tumors. I'm afraid to say that, out of all our experimental subjects, Subject 0 is by far the most intriguing of the bunch.",
+
+"Subject 0 is, always, an amorphous mass of orange cells, closer in nature to what a teratoma is to us: nothing but a collection of tissues growing without rhyme or reason: organs like eyes, fangs and bones growing randomly along the rest of soft tissues. Besides this, there are not complex nor functional organ systems to be found; it's as alive as a teratoma is. If my peers has discarded 0 as waste, this is the reason.",
+
+"And yet, making the assumption that it’s nothing but worthless waste has been a constant mistake. Many, many incidents in our sites involve 0 behaving (as much as it can be said it does) in strange and unexpected ways: creating strange odors, clouds of undetermined gases and even, making unexpected noises, and, only but recently birthing a bunch of Brinkmann forms out of nowhere. This is what Subject 0 truly is: evolutionary potential.",
+
+"Which just begs the question, what even is what we are working with, the Parasprite? It's an open secret that the original sample was not made by us, and that the components of the Parasprite DNA are still a secret to most of the science team. What are the possibilities? Is Subject 0 just another Parasprite form in potential? I'm afraid we require answers, otherwise, something terrible might happen one day."
+
+  ],
+    "itemConfig" : {
+    "rarity" : "common",
+    "price" : 25
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id" : "iwpp_uscmlab2",
+  "title" : "Subject 34 - Overview",
+  "description" : "A progress report of Project Parasprite on Palmer forms.",
+  "icon" : "placeholder.png",
+  "contentPages" : [ 
+  
+  "Subject 34 has been derived from one of the samples of Batch 47-P-RS01. It had a weight of 286 kilograms, a height of 58 inches and a length of 60 inches. Subject 34 showed a high rate of physiological stabilization, being stable before its destruction, 12 days after its creation. It showed typical hyperviolent and erratic behavior, as seen in other instances.",
+
+"Remarkably, Subject 34 showed a limited capacity to reform after its destruction; the result however was an inability to correctly reform and thus suffering physiological degradation. Subject 34 showed resistance to mild temperatures; however, it suffers significant damage from more extreme temperatures. As with other instances before, Subject 34 generates a lump of biomass waste every time it consumes one of our test subjects.",
+
+"^cornflowerblue;Conclusions
+Subject 34 is a favorable candidate as a base model for PROJECT: PARASPRITE; it is advised to replicate and upgrade the genetic code of Batch 47-P-RS01 for further experimentation. No visible progress has been made in getting rid of the biomass waste or with the control of its erratic behavior.
+
+^cornflowerblue;Post-Publishing Updates
+#Subjects derived from Batch 47-P-RS01 officially have been baptized as Palmer forms, in honor of our colleague Dr. Richard Palmer, who synthethized the first Palmer form in site 68.",
+
+"#The Administration has a lot of interest in Palmer forms, being the base commercialization candidate for Project Parasprite. Increase efforts to refine the genetic code of Palmer forms.
+#No, I'm not going to accept the moniker \"fishball\" for Palmer forms. Seriously, you will receive a reprimand from the IAD, ask Dr. Preston about it. -Dr. Herdford."
+
+  ],
+    "itemConfig" : {
+    "rarity" : "common",
+    "price" : 25
+  }
+}
