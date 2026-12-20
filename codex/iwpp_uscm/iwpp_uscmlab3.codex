@@ -1,0 +1,22 @@
+{
+  "id" : "iwpp_uscmlab3",
+  "title" : "Containment Crates - Overview",
+  "description" : "A series of directives for scientists of the USCM.",
+  "icon" : "placeholder.png",
+  "contentPages" : [ 
+  
+  "#Attention: due to our lack of effective ways to dispose of all the biological waste resulting from our experiments, the engineers and scientists of the Miniknog had offered us a brand-new solution: Containment Crates.
+
+#These containment crates are built with the purpose of temporarily store all this waste while our disposal systems are eventually upgraded.",
+
+"#All scientists will take an introductory crash course to learn about the manipulation of the Containment Crate and all of the new protocols for waste storing and disposal.
+
+#All technicians, high-ranking officers and cleaning units will take a crash course to learn all of the technical characteristics, how to control the boxes and all of the new protocols to safely manipulate them. These courses are not optional.
+# -The Administration"
+
+  ],
+    "itemConfig" : {
+    "rarity" : "common",
+    "price" : 25
+  }
+}

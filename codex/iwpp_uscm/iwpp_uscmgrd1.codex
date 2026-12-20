@@ -1,0 +1,21 @@
+{
+  "id" : "iwpp_uscmgrd1",
+  "title" : "EPL-01 - Overview",
+  "description" : "A report of the D&CD on Borstnar Forms.",
+  "icon" : "placeholder.png",
+  "contentPages" : [ 
+  
+  "Emergent Parasprite Lifeform number 1, abbreviated as EPL-01, is a recently discovered Parasprite lifeform found in ^red;XXXX-XX^reset; by our scouting teams. Unlike typical Parasprite lifeforms, EPL-01 is an opportunistic hunter, attacking from the distance rather than erratically charging towards it's prey. Accounts on EPL-01 describe them as materializing out of nowhere and shooting projectiles made of ossified material.",
+
+"This accounts also describe our cleaners getting confused by the appearance of EPL-01, as they resemble Palmer forms in a \"uncanny way\"; for this reason, it has won the moniker of “shammer” between the scouting teams in XXXX-XX^reset;. Due to the distances EPL-01 decides to attack from, our cleaners had to rely on ammo-based weapons, which lack the same effectiveness of our short-ranged flamethrowers.",
+
+"^red;Directives^reset;
+#By petition of Executive Director Julianne Herdford,  EPL-01 subjects will now be called \"Borstnar Forms\". -Gral. Holtzmann
+#All scouting teams will be equipped with capture equipment, it's top priority to capture living Borstnar Forms for further scientific study. -Gral. Holtzmann"
+
+  ],
+    "itemConfig" : {
+    "rarity" : "common",
+    "price" : 25
+  }
+}

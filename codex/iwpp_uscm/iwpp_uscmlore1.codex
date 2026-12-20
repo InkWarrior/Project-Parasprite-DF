@@ -1,0 +1,23 @@
+{
+  "id" : "iwpp_uscmlore1",
+  "title" : "Some News on the Tragedy",
+  "description" : "An internal newspaper number on the tragedy of Site 27.",
+  "icon" : "placeholder.png",
+  "contentPages" : [ 
+  
+  "^yellow;Site 27 is down^reset;
+
+As you may know, containment breaches are one of the many problems Project Parasprite has endured since the beginning, and yet, each time one appears, we have demonstrated our resilience to adapt and reclaim our working sites each time. Unfortunately, that’s not the case for Site 27. Many of you received countless calls for help, and after hours, we can confirm that Site 27 is now fully lost.",
+
+"This is an unprecedented event. Our reports indicate a massive failure of our containment systems, instigated by a nefarious member of our own team: Dr. Nils Mulder. Our IAD agents confirmed that Mulder exploited a programming error in the code of our containment crates, leading to the eventual disaster and tragic loss of the whole staff of Site 27. He has not revealed his motives yet, but we can assure you that we will bring him to justice.",
+
+"An army of Miniknog engineers has been deployed to fix this coding error in all of our containment crates. This shall remind us how our biggest enemies can be our colleagues themselves. Remember to always report suspicious activities and behavior to your IAD officer, so we can stop more incidents from happening in the future.
+
+-The Administration"
+
+  ],
+    "itemConfig" : {
+    "rarity" : "common",
+    "price" : 25
+  }
+}
