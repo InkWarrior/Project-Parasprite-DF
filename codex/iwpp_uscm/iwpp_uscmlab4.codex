@@ -1,17 +1,17 @@
 {
   "id" : "iwpp_uscmlab4",
-  "title" : "Duties Reassigment",
-  "description" : "A USCM document directed to scientists of Project Parasprite.",
+  "title" : "Duty Reassignment",
+  "description" : "A USCM document directed to the scientists of Project Parasprite.",
   "icon" : "placeholder.png",
   "contentPages" : [ 
   
-  "^red;This document is only to be seen by authorized personnel, any dissemination of these files will result in an immediate arrest by the Internal Affairs Division.^reset;
+  "^red;This document is only to be seen by authorized personnel, any dissemination of these files will result in immediate detainment by the Internal Affairs Division.^reset;
 
-#Recent events has shown the Administration that the evolutionary potential of the Parasprite goes beyond what we used to know. It's in their best interest that our knowledge on Parasprite lifeforms expands, and for this we have selected our most notable scientists, you being one of them.",
+#Recent events has shown the Administration that the evolutionary potential of the Parasprite goes beyond what we initially knew. It's in their best interest that our knowledge on these lifeforms expands, and for this we have selected our most notable scientists, you being one of them.",
 
-"#The IAD, with the approval of Executive Director Julianne Herdford, hereby reassigns your duties as a researcher of PROJECT PARASPRITE to work under a temporary project under the name SILENT ARROW. You’ll be assigned a new staff and a new working place with all necessary equipment. It's strictly forbidden for you and your staff to talk of your work under SILENT ARROW, violating this will result in immediate arrest."
+"#The IAD, with the approval of Executive Director Julianne Herdford, hereby reassigns your duties as a researcher of PROJECT PARASPRITE to work under a temporary project under the name SILENT ARROW. You’ll be assigned new staff and a new working place with all the necessary equipment. It's strictly forbidden for you and your staff to talk of your work under SILENT ARROW, violating this will result in immediate detainment."
 
-"#Your main objective is to develop a potential cure for two new discovered patogens, labeled as \"ichor\" and as \"prion spores\". All knowledge produced on this project will remain without credit. Once a proper cure for these patogens is developed, you and your staff will end your duties with SILENT ARROW and resume activities on PROJECT PARASPRITE.
+"#Your main objective is to develop a potential cure for two newly discovered pathogens, designated respectively as \"ichor\" and \"prion spores\". All knowledge produced on this project will be done anonymously. Once a proper cure for these pathogens is developed, you and your staff will end your duties with SILENT ARROW and resume work on PROJECT PARASPRITE.
 # -Lyon Gautier, Executive Director of the IAD"
 
   ],

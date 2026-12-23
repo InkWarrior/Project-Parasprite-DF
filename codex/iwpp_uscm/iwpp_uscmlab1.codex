@@ -1,22 +1,22 @@
 {
   "id" : "iwpp_uscmlab1",
   "title" : "Subject 21 - Overview",
-  "description" : "A progress report of Project Parasprite on Brinkmann forms.",
+  "description" : "A progress report from Project Parasprite regarding Brinkmann forms.",
   "icon" : "placeholder.png",
   "contentPages" : [ 
   
-  "Subject 21 had been derived from one of the samples of Batch 30-P-RS40. All three instances had a weight of 45 pounds, a height of 17 inches and a length of 16 inches on average. The original instance suffered from physiological degradation, reforming until it found a stable form in three rounded shapes, each one counting with a singular eye in the front. They showed typical hyperviolent and erratic behavior, as seen in other instances.",
+  "Subject 21 had been derived from one of the samples of Batch 30-P-RS40. All three instances had a weight of 45 pounds, a height of 17 inches and a length of 16 inches on average. The original instance suffered from physiological degradation, reforming until it found a stable form in three rounded shapes, each one possessing a singular eye. They showed the typical hyperviolent and erratic behavior as seen in other instances.",
 
-"Subject 21 is unable to consume any of the test subjects, instead neutralizing and injuring them with bludgeoning attacks by using their own bodies. Subject 21 proved to be more effective at this process when all three instances were together. Autopsy reports show that Subject 21 were able to create a flexible skeletal structure, possibly allowing them to move around tight spaces.",
+"Subject 21 is unable to consume any of the test subjects we provide, instead injuring and neutralizing them with bludgeoning attacks using their own bodies. Subject 21 proved to be more effective at this process when all three instances were together. Autopsy reports show that Subject 21 was able to create a flexible skeletal structure, possibly allowing them to move within tight spaces.",
 
 "^cornflowerblue;Conclusions^reset;
-Subject 21 is a possible candidate for commercialization. Despite their drawbacks, Subject 21 can favorably be contained and used as a countermeasure against interlopers, or being a satisfying infiltration and sabotage bioweapon as well. Experiments will continue to upgrade the characteristics of Subject 21, while the Administration decides what should be done.",
+Subject 21 is a possible candidate for commercialization. Despite their drawbacks, Subject 21 can favorably be contained and used as a countermeasure against interlopers, or as a satisfying infiltration and sabotage bioweapon as well. Experiments will continue to upgrade the characteristics of Subject 21, while Administration decides how they should be deployed.",
 
 "^cornflowerblue;Post-Publishing Updates^reset;
 #Subjects derived from Batch 30-P-RS40 officially have been baptized as Brinkmann forms, in honor of our colleague Dr. Hanz Brinkmann, who synthesized the first Brinkmann forms in site 190. -Dr. Herdford
-#Brinkmann forms had been accepted as candidates for commercialization. There are current plans to utilize these life-forms as security measures inside our ships. -Dr. Herdford",
+#Brinkmann forms have been accepted as candidates for commercialization. There are currently plans to utilize these life-forms as security measures inside our ships. -Dr. Herdford",
 
-"#I'm baffled at how the moniker \"verminteye\" has quickly popularized after Dr. Preston said it as a pun in one of our reports. Please, do not replicate this out-of-place behavior from Dr. Preston. -Dr. Herdford"
+"#I'm baffled at how the moniker \"Verminteye\" has been quickly popularized after Dr. Preston said it as a pun in one of our reports. Please, do not let this unprofessional behavior from Dr. Preston continue. -Dr. Herdford"
 
   ],
     "itemConfig" : {
